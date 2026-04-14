@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "SnapStatus Saver",
+    "slug": "snapstatus-saver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "snapstatus",
+    "userInterfaceStyle": "light",
+
+    "android": {
+      "package": "com.snapstatus.saver.app",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#6366F1"
+      },
+      "edgeToEdgeEnabled": true
+    },
+
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Save WhatsApp statuses to gallery",
+        "NSPhotoLibraryAddUsageDescription": "Save downloaded statuses"
+      }
+    },
+
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#6366F1"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow Status Saver to access your media",
+          "savePhotosPermission": "Allow Status Saver to save statuses"
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
